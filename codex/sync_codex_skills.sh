@@ -164,6 +164,22 @@ YAML
 
 install_pptx
 
+# The standalone PPT skill is a sibling of research-builder after installation.
+python3 - "$RB" <<'PY'
+from pathlib import Path
+import sys
+root = Path(sys.argv[1])
+links = {
+    'USAGE.md': ('(paper-figure-pptx/assets/templates/academic-report/README.md)', '(../paper-figure-pptx/assets/templates/academic-report/README.md)'),
+    'knowledge/academic-presentations.md': ('(../paper-figure-pptx/assets/templates/academic-report/README.md)', '(../../paper-figure-pptx/assets/templates/academic-report/README.md)'),
+}
+for relative, (source, installed) in links.items():
+    path = root / relative
+    if path.exists():
+        text = path.read_text(encoding='utf-8')
+        path.write_text(text.replace(source, installed), encoding='utf-8')
+PY
+
 echo "synced research-builder -> $RB"
 echo "synced paper-survey     -> $PS"
 echo "synced paper-rebuttal   -> $PR"

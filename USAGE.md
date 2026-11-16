@@ -1,5 +1,7 @@
 # 使用说明
 
+整套学术报告与授课课件的组织规则见 [knowledge/academic-presentations.md](knowledge/academic-presentations.md)，可编辑范例见 [七页模板包](paper-figure-pptx/assets/templates/academic-report/README.md)。文字润色与结构重构按用户授权范围区分。
+
 给第一次上手的人。安装见 [README](README.md)，规则全文见 `SKILL.md` 与各手册。下面按用途给出说法、它会做什么和你得到什么。
 
 ## 开始之前

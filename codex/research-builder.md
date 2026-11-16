@@ -2,7 +2,7 @@
 
 在研究者主导下，按五阶段把研究者调研并读过的文献、研究方向和素材推进成能跑、忠实、诚实的研究产出。四类活是科研、论文写作与投稿前审校、改写润色、画图做 PPT。规则本体在 `~/.codex/skills/research-builder/`(由 `codex/sync_codex_skills.sh` 生成，没有就改成你的 clone 路径)，本文件只给 Codex 入口与顺序，不重复规则。
 
-Codex 没有子进程，各阶段顺序做，或开多个 codex 会话并行。一个文件同一时间只让一个会话写。
+按当前环境实际提供的代理能力组织工作。一个文件同一时间只让一个会话写。
 
 ## 先读哪个文件
 
@@ -18,6 +18,7 @@ Codex 没有子进程，各阶段顺序做，或开多个 codex 会话并行。�
 | 出 Word 稿，跑检查脚本 | `tools/README.md` |
 | 只剩大规模实验时的交接 | `tools/server_plan_template.md` |
 | 写作、画图、做 PPT 的素材 | `materials/README.md` |
+| 整套学术报告与授课课件的制作或结构重构 | [knowledge/academic-presentations.md](../knowledge/academic-presentations.md) |
 
 ## 不读文件也必须守的几条
 
@@ -44,4 +45,5 @@ Codex 没有子进程，各阶段顺序做，或开多个 codex 会话并行。�
 
 - 实验图沿用 `figure-style/` 的风格。先读 `figure-style/README.md`，把 `figure-style/figstyle.py` 复制到论文绘图脚本旁边，从 `figure-style/examples/` 挑最接近的样例改数据。
 - 本子图、动机图与系统图用独立的 `paper-figure-pptx` 技能，版式原型见 `knowledge/figure-archetypes.md`，规则都在该技能里。
-- 润色 PPT 或 Word 时就地改文字，不动版式。讲故事方式照 `knowledge/storytelling.md`，按 `writing-deai.md` 第 3 节的流程改写，改完跑 `tools/polish_check.py` 到零红线，并列出改了哪些、为什么。
+- 只润色 PPT 或 Word 文字时保留版式。讲故事方式照 `knowledge/storytelling.md`，按 `writing-deai.md` 第 3 节的流程改写，改完跑 `tools/polish_check.py`。
+- 制作或结构重构整套学术报告与授课课件时读 [knowledge/academic-presentations.md](../knowledge/academic-presentations.md)。按当前请求与已有授权完成这一分支，不套用科研阶段确认流程。章节、标题与逐页讲稿一起检查，系统插图和实验数据图仍沿用各自已有规则。

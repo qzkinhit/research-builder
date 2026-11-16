@@ -53,7 +53,7 @@ description: 在研究者主导下，按对齐、搭系统、忠实 baseline、�
 
 ## 可单独调用的六件事
 
-**画本子图、动机图与系统图，用独立的 `paper-figure-pptx` 技能。** 它与本技能安装在同级目录，仓库里的源文件是 `paper-figure-pptx/SKILL.md`。布局、箭头、字体、图标、矢量保存和检查的规则都在那里，版式原型见 `knowledge/figure-archetypes.md`。整套汇报 PPT 参考 `materials/ppt/` 的版式与讲法。实测数据图的画法在 `figure-style/`，放进 PPT 时保持矢量，关键数字与结论标红加粗。
+**画本子图、动机图与系统图，用独立的 `paper-figure-pptx` 技能。** 它与本技能安装在同级目录，仓库里的源文件是 `paper-figure-pptx/SKILL.md`。布局、箭头、字体、图标、矢量保存和检查的规则都在那里，版式原型见 `knowledge/figure-archetypes.md`。制作或结构重构整套学术报告与授课课件时，另读 [knowledge/academic-presentations.md](knowledge/academic-presentations.md)，并参考 `materials/ppt/` 的版式与讲法。实测数据图的画法在 `figure-style/`，放进 PPT 时保持矢量，关键数字与结论标红加粗。
 
 **画实验图与排实验表。** 先读 `figure-style/README.md`，把 `figure-style/figstyle.py` 复制到论文的绘图脚本旁边，从 `figure-style/examples/` 里挑最接近的样例改数据。表按 `figure-style/tables/README.md` 排。图表数据只从实验记录读。
 
