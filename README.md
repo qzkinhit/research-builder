@@ -30,6 +30,7 @@ research-builder 是一套给 Claude Code 与 Codex 用的科研辅助 skill。�
 | 学术插图 | 独立的 `paper-figure-pptx` 技能，做可编辑的动机图、系统图与本子图，带 16 个自绘 SVG 入门图标 |
 | 模板 | 中英镜像的 LaTeX 骨架、镜像核对脚本、数字回填脚本、rebuttal 模板 |
 | 调研 | 独立的 `paper-survey` 技能，优先抓 arXiv 的 LaTeX 源与 HTML，按权威与开源筛选 |
+| 多模型协作 | 研究者主导，决策模型（本机）统筹与核对，生产力模型（服务器上循环运行）写代码、跑实验、做核查，创意模型出 idea 与审读。含任务书与状态文件的接口、并行线与并发上限、巡检与送审规则和一套模板 |
 | 讨论期回复与修订稿 | 独立的 `paper-rebuttal` 技能，六阶段每阶段等你确认，含手册、英文句式、中英对照回复工程、OpenReview Markdown 导出、修订稿分色页边批注和全精度数字核对脚本。发帖与上传由你本人完成 |
 | 图形界面 | [BiWrite](https://github.com/zzccppp/biwrite) 桌面编辑器，中英双语逐段对照写作，LaTeX 实时编译预览，写作助手按本 skill 的规则润色、仿写、画图与修复 LaTeX |
 
@@ -95,8 +96,9 @@ python3 -m venv ~/.venvs/rb && ~/.venvs/rb/bin/pip install -r ~/.claude/skills/r
 | `writing-playbook.md` | 论文叙事、取舍、数字与术语、版面、表、图、交稿前检查 |
 | `writing-deai.md` | 标点与句式的硬禁令，32 条 AI 腔模式，改写流程与声音匹配 |
 | `diagnostic-playbook.md` | 方法低于 baseline、基线数值异常、作业崩溃时的排查顺序 |
+| `collaboration.md` | 多模型协作的分工、文件接口、执行循环、巡检、送审与常见坑 |
 | `knowledge/` | 讲故事的套路、论文骨架、benchmark 论文、基金本子、rebuttal、图的版式原型 |
-| `templates/` | 中英镜像 LaTeX 骨架、数字回填脚本、rebuttal 模板 |
+| `templates/` | 中英镜像 LaTeX 骨架、数字回填脚本、rebuttal 模板、多模型协作模板 |
 | `figure-style/` | 实验图模块、样例与渲染图，`tables/` 是实验表的宏与生成脚本 |
 | `tools/` | `polish_check.py`、`audit_tex.py`、`docx_deai.py`、`build_docx.py`、`docx_layout_check.py`、交接文档模板 |
 | `paper-survey/` | 调研 skill，安装时单独部署 |
