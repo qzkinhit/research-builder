@@ -79,12 +79,12 @@ python3 scripts/native_objects.py candidate.pptx svg-ready.pptx --svg-map svg-ma
 
 ## 原生箭头
 
-先确认连接的含义，再选视觉路线。相邻区块之间可以让箭头从高度相同的边缘位置直接连过去，不必从框中心绕出再多次转折。
+先确认连接的含义，再选视觉路线。相邻区块之间让实心粗箭头从高度一致的边缘直接平直连过去，右上到左下的相邻跨层连接直接画短粗斜箭头，不必从框中心绕出再多次转折。两列之间的通道留够 `5 mm` 以上，使粗箭头的水平箭身与三角箭头端都能完整显示，避免间距过窄只剩一个挤在缝里的三角形。
 
 - 支持原生连接的 API 里用 source、target 和 from/to side。
-- 长折线保持为 `p:cxnSp`，用 `bentConnector2` 到 `bentConnector5` 表示两到五段的正交线。
+- 长折线可用 `p:cxnSp`（`bentConnector2` 到 `bentConnector5`），但 LibreOffice Impress 导出 PDF 时常会自动重算或首尾翻转带折点的 `p:cxnSp`。需要严格固定折点坐标的有向主干线、合流总线或底部反馈回路，优先用 `build_freeform` 按显式坐标生成单个不封闭路径（`fill="none"`，线宽 `2.2` 到 `2.8 pt`），并在 `a:ln` 上挂 `<a:tailEnd type="triangle" w="med" len="med"/>`，既保持单个原生可编辑路径对象，又在 PowerPoint 与 LibreOffice 中完全一致且绝不翻转。
 - 尾端方向通常由 `a:tailEnd` 指定。箭头实际指向哪里，要对照起点和终点确认，属性名本身说明不了。
-- `rightArrow`、`downArrow` 是完整的原生箭头。没有箭头的连接线可以是合法的无向关系，只在流程要求有向时才检查箭头是否齐全。
+- `rightArrow`、`downArrow`、`upArrow` 是完整的原生块箭头，不用黑描边的剪贴画风格，内部带字时把 `adjustments[0]` 调大到 `0.72` 以上以加宽箭杆。没有箭头的连接线可以是合法的无向关系，只在流程要求有向时才检查箭头是否齐全。并列的定义分量或独立成因卡片之间不加内部箭头。
 
 需要固定折线路径时用路由映射。坐标以幻灯片画布为基准，默认单位是 96 DPI 的像素。
 
