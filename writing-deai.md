@@ -359,7 +359,13 @@
 
 #### 30. 重复与数字复述
 
-**问题。** 同一观点在多处出现，或正文复述表和图里已有的数字。规则见 `writing-playbook.md` 第 3、4 节。
+**观察点。** 反复出现的 x of y，9 of 9 这类满数，补在句尾括号里的数字，把图里每个数依次念一遍的句子。
+
+**问题。** 同一观点在多处出现，或正文复述表和图里已有的数字。规则见 `writing-playbook.md` 第 3、4 节与 `knowledge/finishing-lessons.md`。
+
+> Before: PairSift is higher on 8 of 8 tables (0.913 on Shop, 0.921 on Songs, 0.864 on Grid).
+>
+> After: PairSift is higher on all tables, and the margin is widest on Grid, where duplicates differ in more than one field.
 
 #### 31. 造新词与同物多名
 

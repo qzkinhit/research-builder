@@ -13,6 +13,7 @@ description: "按参考图与最新论文制作、修改可编辑的学术系统
 |---|---|---|
 | `SKILL.md` | 工作顺序和必须遵守的规则 | 每次启动 |
 | `references/paper-styles.md` | 用户参考图的存放、索引与选用方法 | 需要参考用户论文的画图风格时 |
+| `references/compact-figures.md` | 紧凑画法，含动机图、系统图、计算图、理论图、定理标签、逐像素比对与中文版 | 画方法内部的计算与数据流，或用户要求字更大、空隙更少时 |
 | `references/layout-and-type.md` | 版式、字号换算、字号可调性、字体回退 | 调整密度与字号，或字体渲染出问题时 |
 | `references/icon-library.md` | 图标素材库、自行设计图标、提取与归档 | 添加、选择或设计图标时 |
 | `references/pptx-native.md` | 原生对象、SVG 嵌入、箭头路由、合并 PPT，及辅助脚本用法 | 处理分组、SVG、箭头或合并时 |

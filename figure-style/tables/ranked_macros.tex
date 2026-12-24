@@ -1,0 +1,39 @@
+% Compact table style with circled ranks, the second style of figure-style/tables/README.md.
+% Put \input{ranked_macros} in the preamble after booktabs and xcolor. The circled digits are 4.4 pt, so the text font
+% must be scalable, for example times or lmodern. Do not load table_macros.tex in the same paper,
+% because both files define \best, \secondbest, tabBest and tabSecond.
+%
+%   every table               \centering\tablefont right after the label, no other size command
+%   ranked value              0.904\rk{4}
+%   first place in a column   \best{0.957\rk{1}}         bold on red
+%   second and third place    \secondbest{0.947\rk{2}}   on light blue
+%   mean and deviation        \meanstd{0.957}{0.006}
+%   header on two lines       \theadc{Labels}{used}  centered,  \theadl{First}{line}  left aligned
+%   text shared by n rows     \same{3}{F1}               written in the first of the n rows
+%   row with a fraction       \fracstrut in one cell of the row
+%   names                     \mth{PairSift} for methods, \dsn{Shop} for data sets
+\usepackage{array}
+\usepackage{colortbl}
+\usepackage{multirow}
+\usepackage{pict2e}
+
+% \tablefont is the only place that sets type size, leading, column gap and row height. No table is scaled.
+\newcommand{\tablefont}{\fontsize{8}{9.6}\selectfont\setlength{\tabcolsep}{2.5pt}\renewcommand{\arraystretch}{1}}
+
+\definecolor{tabBest}{RGB}{255,199,206}
+\definecolor{tabSecond}{RGB}{217,230,242}
+\newcommand{\best}[1]{\cellcolor{tabBest}\textbf{#1}}
+\newcommand{\secondbest}[1]{\cellcolor{tabSecond}#1}
+% \rkgap keeps the width of a circled rank in the deviation line of \meanstd.
+\newcommand{\rk}[1]{\hspace{0.4pt}\raisebox{-0.4pt}{\setlength{\unitlength}{1pt}\begin{picture}(5.8,5.8)\linethickness{0.3pt}\put(2.9,2.9){\circle{5.6}}\put(2.9,2.9){\makebox(0,0){\normalfont\fontsize{4.4}{4.4}\selectfont #1}}\end{picture}}}
+\newcommand{\rkgap}{\hspace{6.2pt}}
+
+\newcommand{\meanstd}[2]{\begin{tabular}[t]{@{}r@{}}#1\\[-2pt]{\mdseries\fontsize{7}{7.6}\selectfont$\pm$#2}\rkgap\end{tabular}}
+\newcommand{\theadc}[2]{\begin{tabular}[b]{@{}c@{}}#1\\#2\end{tabular}}
+\newcommand{\theadl}[2]{\begin{tabular}[b]{@{}l@{}}#1\\#2\end{tabular}}
+% 9.6 pt is the row height of \tablefont.
+\newcommand{\same}[2]{\multirow{#1}{*}{$\nulldelimiterspace=0pt\left.\vcenter{\hbox{\rule{0pt}{\dimexpr9.6pt*#1-5pt\relax}}}\right\}$\hspace{1.5pt}#2}}
+\newcommand{\fracstrut}{\rule[-4.8pt]{0pt}{14.8pt}}
+
+\newcommand{\mth}[1]{\textsc{#1}}
+\newcommand{\dsn}[1]{\texttt{#1}}
