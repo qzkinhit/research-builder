@@ -5,11 +5,11 @@
 **友情链接** · [LINUX DO](https://linux.do/)，research-builder 交流讨论的社区。
 
 > [!TIP]
-> **图形界面 BiWrite。** [BiWrite](https://github.com/zzccppp/biwrite) 是本 skill 的桌面编辑器（macOS 与 Windows），用来写中英双语论文。左侧写正文，右侧逐段对照另一种语言，LaTeX 论文在旁边编译成 PDF，未保存的修改也能编译，点击 PDF 中的句子即可选中源码。它的写作助手按本 skill 的规则工作，润色与修改按 `writing-deai.md` 去 AI 腔并匹配你的文风，仿写按 `knowledge/` 的论文骨架，图表按 `figure-style/`，PPT 图按 `paper-figure-pptx/` 的可编辑插图规则并使用图标库，另有语法修复和先编译检查再写入的智能应用。BiWrite 可以在设置中把 skill 更新到本仓库的最新版本，也可以直接使用你本机的 skill 文件夹，`materials/` 中的论文、文风样本、参考图和图标都会用上。下载见 [Releases](https://github.com/zzccppp/biwrite/releases)。
+> **图形界面 BiWrite。** [BiWrite](https://github.com/zzccppp/biwrite) 是本 skill 的桌面编辑器（macOS 与 Windows），用来写中英双语论文。左侧写正文，右侧逐段对照另一种语言，LaTeX 论文在旁边编译成 PDF，未保存的修改也能编译，点击 PDF 中的句子即可选中源码。左侧栏列出项目文件和整篇论文的大纲，图和表可以在单独的窗口中打开，互相对照。它的写作助手按本 skill 的规则工作，润色与修改按 `writing-deai.md` 去 AI 腔并匹配你的文风，仿写按 `knowledge/` 的论文骨架，图表按 `figure-style/`，PPT 图按 `paper-figure-pptx/` 的可编辑插图规则并使用图标库，另有语法修复，结果在采纳时先编译检查再写入。BiWrite 可以在设置中把 skill 更新到本仓库的最新版本，也可以直接使用你本机的 skill 文件夹，`materials/` 中的论文、文风样本、参考图和图标都会用上。下载见 [Releases](https://github.com/zzccppp/biwrite/releases)。
 >
-> *GUI.* [BiWrite](https://github.com/zzccppp/biwrite) is the desktop editor of this skill for writing a paper in English and Chinese side by side. Its writing assistant applies these rules to polishing, new paragraphs, figures, editable PowerPoint figures and LaTeX repair, updates the skill from this repository, and can use your own skill folder with its `materials/`.
+> *GUI.* [BiWrite](https://github.com/zzccppp/biwrite) is the desktop editor of this skill for writing a paper in English and Chinese side by side. A sidebar lists the files of the project and the outline of the whole paper, and figures and tables open in windows of their own. Its writing assistant applies these rules to polishing, new paragraphs, figures, editable PowerPoint figures and LaTeX repair, updates the skill from this repository, and can use your own skill folder with its `materials/`.
 
-<p align="center"><img src="https://raw.githubusercontent.com/zzccppp/biwrite/master/docs/images/zh/assistant.jpg" alt="BiWrite 的写作助手" width="860"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/zzccppp/biwrite/master/docs/images/zh/overview.jpg" alt="BiWrite 的界面，从左到右是项目文件与大纲、LaTeX 源码、PDF 和写作助手，一张图和一个表在单独的窗口中打开" width="960"></p>
 
 research-builder 是一套给 Claude Code 与 Codex 用的科研辅助 skill。它把一位研究者在数据质量与数据准备方向写顶会与汇刊论文时形成的五阶段工作流程、写作纪律和检查工具整理成规则，让 AI 在研究者的主导下承担其中的工程实现、实验记录、排版、润色和核查。
 
@@ -32,7 +32,7 @@ research-builder 是一套给 Claude Code 与 Codex 用的科研辅助 skill。�
 | 调研 | 独立的 `paper-survey` 技能，优先抓 arXiv 的 LaTeX 源与 HTML，按权威与开源筛选 |
 | 多模型协作 | 研究者主导，决策模型（本机）统筹与核对，生产力模型（服务器上循环运行）写代码、跑实验、做核查，创意模型出 idea 与审读。含任务书与状态文件的接口、并行线与并发上限、巡检与送审规则和一套模板 |
 | 讨论期回复与修订稿 | 独立的 `paper-rebuttal` 技能，六阶段每阶段等你确认，含手册、英文句式、中英对照回复工程、OpenReview Markdown 导出、修订稿分色页边批注和全精度数字核对脚本。发帖与上传由你本人完成 |
-| 图形界面 | [BiWrite](https://github.com/zzccppp/biwrite) 桌面编辑器，中英双语逐段对照写作，LaTeX 实时编译预览，写作助手按本 skill 的规则润色、仿写、画图与修复 LaTeX |
+| 图形界面 | [BiWrite](https://github.com/zzccppp/biwrite) 桌面编辑器，中英双语逐段对照写作，LaTeX 编译预览，文件与大纲侧栏，图表单独窗口，写作助手按本 skill 的规则润色、仿写、画图与修复 LaTeX |
 
 ## 快速开始
 
